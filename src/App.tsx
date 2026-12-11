@@ -1,4 +1,8 @@
-import { useState } from 'react'
+import {
+  useState,
+  type FormEvent,
+  type ReactNode
+} from 'react'
 import {
   LayoutDashboard, Users, GraduationCap, FileText,
   FileCheck, Receipt, Wallet, ChartNoAxesCombined,
